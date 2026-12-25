@@ -1,0 +1,33 @@
+{
+  "motion": {
+    "end_effector_position": [0, 3],
+    "end_effector_rotation": [3, 7],
+    "base_position": [7, 10],
+    "base_rotation": [10, 14]
+  },
+  "sections": {
+    "wrist_missing": "lightweight",
+    "agentview_missing": "world_model",
+    "all_vision_missing": "lightweight"
+  },
+  "lightweight": {
+    "min_generate_prefix_steps": 64,
+    "wrist_flow_confidence_threshold": 0.05,
+    "third_flow_confidence_threshold": 0.08,
+    "wrist_translation_budget_m": 0.15,
+    "wrist_rotation_budget_rad": 0.7,
+    "third_translation_budget_m": 0.3,
+    "third_rotation_budget_rad": 0.7
+  },
+  "world_model": {
+    "third_max_generations": 8,
+    "max_innovation": 0.35,
+    "max_state_ood_fraction": 0.35,
+    "max_visible_validation_error": 0.2,
+    "third_min_innovation_when_moving": 0.002,
+    "moving_translation_metres": 0.012,
+    "moving_rotation_radians": 0.12,
+    "max_consecutive_world_errors": 3,
+    "rpc_timeout_seconds": 120
+  }
+}

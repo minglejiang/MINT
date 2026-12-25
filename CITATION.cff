@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use MINT, please cite it as below."
+title: "MINT: keeping a robot policy acting when cameras drop out"
+abstract: >-
+  MINT keeps a robot policy acting when cameras drop out partway through a
+  task: the policy learns with camera views missing, and a router fills in the
+  missing views as long as its predictions are reliable.
+type: software
+license: MIT
+authors:
+  - family-names: "Jiang"
+    given-names: "Mingle"
+    affiliation: "University of Sydney"
+repository-code: "https://github.com/minglejiang/MINT"
+keywords:
+  - robotics
+  - vision-language-action
+  - missing camera
+  - robustness
+  - world model
+preferred-citation:
+  type: article
+  title: "Learning to Act under Visual Interruptions with Vision-Language-Action Models"
+  authors:
+    - family-names: "Jiang"
+      given-names: "Mingle"
+    - family-names: "Xu"
+      given-names: "Rui"
+    - family-names: "Wang"
+      given-names: "Yunke"
+    - family-names: "Xu"
+      given-names: "Chang"
+  journal: "arXiv preprint arXiv:2609.35003"
+  year: 2026
+  url: "https://arxiv.org/abs/2609.35003"
